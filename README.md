@@ -25,11 +25,6 @@ Atualmente, destacamos dois projetos:
 
 ---
 
-### 🛠️ Tecnologias e ferramentas
-
-\<img alt="HTML5" title="HTML5" width="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" /> \<img alt="JavaScript" title="JavaScript" width="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" /> \<img alt="Git" title="Git" width="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" /> \<img alt="GitHub" title="GitHub" width="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" />
-
----
 
 ### 🔬 Projeto em destaque
 
@@ -41,12 +36,3 @@ Uma iniciativa para ampliar a transparência, a documentação e a rastreabilida
 
 ---
 
-### 📊 GitHub
-
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=rodrigonsf&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br](https://github-readme-stats.vercel.app/api?username=rodrigonsf\&show_icons=true\&theme=tokyonight\&include_all_commits=true\&locale=pt-br)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rodrigonsf&layout=compact&theme=tokyonight&locale=pt-br](https://github-readme-stats.vercel.app/api/top-langs/?username=rodrigonsf\&layout=compact\&theme=tokyonight\&locale=pt-br)" /> \</p>
-
----
-
-\<p align="center">
-&#x20; \<i>Investigar, compreender e construir conhecimento.\</i>
-\</p>
