@@ -13,15 +13,15 @@ Atualmente, destacamos dois projetos:
 
 ---
 
-### 🧭 Áreas de interesse
-
-- Epistemologia
-- Inteligência artificial
-- Ciência aberta
-- Organização do conhecimento
-- Governança digital
-- Ciência, Tecnologia e Sociedade (CTS)
-- Tecnologia
+<h2>🧭 Áreas de interesse</h2>
+<p>
+  <img src="https://img.shields.io/badge/Epistemologia-075B50?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Filosofia_da_Ciência-075B50?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Inteligência_Artificial-075B50?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Ciência_Aberta-075B50?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Metodologia_Científica-075B50?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Governança_Digital-075B50?style=flat-square"/>
+</p>
 
 ---
 
