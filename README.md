@@ -8,7 +8,7 @@ Desenvolvemos projetos que aproximam reflexão epistemológica e experimentaçã
 
 Atualmente, destacamos dois projetos:
 
-- 🔬 **[Rastro Científico](https://github.com/rodrigonsf/rastro_cientifico):** ferramenta para documentar, organizar e recuperar informações sobre o uso de inteligência artificial generativa e preditiva na pesquisa científica.
+- 🔬 **[Rastro Científico](https://github.com/epistemeria/rastro_cientifico):** ferramenta para documentar, organizar e recuperar informações sobre o uso de inteligência artificial generativa e preditiva na pesquisa científica.
 - 📚 **Epistemeria:** iniciativa dedicada ao conhecimento, à investigação e à produção intelectual.
 
 ---
