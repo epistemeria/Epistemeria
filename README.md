@@ -1,4 +1,4 @@
-# 🧠 EpistemerIA
+# 🧠 Epistemeria
 
 **`Epistemologia • Inteligência Artificial • Ciência • Tecnologia`**
 
