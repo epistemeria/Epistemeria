@@ -1,91 +1,52 @@
+# 🧠 EpistemerIA
 
-<h1 align="left">👨🏻‍💻 rodrigonsf</h1>
+**`Epistemologia • Inteligência Artificial • Ciência • Tecnologia`**
 
-<h3 align="left">
-  Ciência &nbsp;•&nbsp; Epistemologia &nbsp;•&nbsp; Tecnologia
-</h3>
+Somos interessados nas relações entre epistemologia, inteligência artificial, ciência e produção do conhecimento. Nossa atuação em projetos autorais busca explorar como ferramentas digitais podem contribuir para a pesquisa científica, a organização do conhecimento e a transparência dos processos de investigação.
 
-<p align="left">
-  Sou interessado nas relações entre ciência, tecnologia e produção do conhecimento.
-  Desenvolvo projetos autorais que exploram como ferramentas digitais podem contribuir
-  para a pesquisa científica, a organização do conhecimento e a transparência dos
-  processos de investigação.
-</p>
+Desenvolvemos projetos que aproximam reflexão epistemológica e experimentação tecnológica, com atenção especial às possibilidades e aos desafios da inteligência artificial na ciência.
 
-<p align="left">
-  Minha atuação aproxima reflexão epistemológica e experimentação tecnológica,
-  com atenção especial às possibilidades e aos desafios da inteligência artificial
-  na ciência.
-</p>
+Atualmente, destacamos dois projetos:
 
-<h2>🔬 Projetos</h2>
+- 🔬 **[Rastro Científico](https://github.com/rodrigonsf/rastro_cientifico):** ferramenta para documentar, organizar e recuperar informações sobre o uso de inteligência artificial generativa e preditiva na pesquisa científica.
+- 📚 **Epistemeria:** iniciativa dedicada ao conhecimento, à investigação e à produção intelectual.
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>📚 Epistemeria</h3>
-      <p>
-        Iniciativa dedicada ao conhecimento, à investigação e à produção intelectual.
-      </p>
-    </td>
-    <td width="50%">
-      <h3>🔬 Rastro Científico</h3>
-      <p>
-        Projeto voltado à documentação, organização e rastreabilidade do uso
-        de inteligência artificial na pesquisa científica.
-      </p>
-      <a href="https://github.com/rodrigonsf/rastro_cientifico">
-        Acessar repositório →
-      </a>
-      <br/>
-      <a href="https://doi.org/10.5281/zenodo.24566884">
-        Publicação no Zenodo (DOI)
-      </a>
-    </td>
-  </tr>
-</table>
+---
 
-<hr/>
+### 🧭 Áreas de interesse
 
-<h2>🧭 Áreas de interesse</h2>
+- Epistemologia
+- Inteligência artificial
+- Ciência aberta
+- Organização do conhecimento
+- Governança digital
+- Ciência, Tecnologia e Sociedade (CTS)
+- Tecnologia
 
-<p>
-  <img src="https://img.shields.io/badge/Epistemologia-075B50?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Filosofia_da_Ciência-075B50?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Inteligência_Artificial-075B50?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Ciência_Aberta-075B50?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Metodologia_Científica-075B50?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Governança_Digital-075B50?style=flat-square"/>
-</p>
+---
 
-<hr/>
+### 🛠️ Tecnologias e ferramentas
 
-<h2>🛠️ Tecnologias e ferramentas</h2>
+\<img alt="HTML5" title="HTML5" width="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" /> \<img alt="JavaScript" title="JavaScript" width="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" /> \<img alt="Git" title="Git" width="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" /> \<img alt="GitHub" title="GitHub" width="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" />
 
-<p align="left">
-  <img alt="Git" title="Git" width="38"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"/>
-  &nbsp;
-  <img alt="GitHub" title="GitHub" width="38"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"/>
-</p>
+---
 
-<hr/>
+### 🔬 Projeto em destaque
 
-<h2>📊 GitHub Statistics</h2>
 
-<p align="center">
-  <img height="165"
-    src="https://github-readme-stats.vercel.app/api?username=rodrigonsf&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
-    alt="Estatísticas do GitHub"/>
-  &nbsp;
-  <img height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=rodrigonsf&layout=compact&theme=tokyonight&locale=pt-br"
-    alt="Linguagens mais utilizadas"/>
-</p>
 
-<hr/>
+Uma iniciativa para ampliar a transparência, a documentação e a rastreabilidade do uso de inteligência artificial na pesquisa científica.
 
-<p align="center">
-  <i>Investigar, compreender e construir conhecimento.</i>
-</p>
+**Publicação:** [DOI: 10.5281/zenodo.24566884](https://doi.org/10.5281/zenodo.24566884)
+
+---
+
+### 📊 GitHub
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=rodrigonsf&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br](https://github-readme-stats.vercel.app/api?username=rodrigonsf\&show_icons=true\&theme=tokyonight\&include_all_commits=true\&locale=pt-br)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rodrigonsf&layout=compact&theme=tokyonight&locale=pt-br](https://github-readme-stats.vercel.app/api/top-langs/?username=rodrigonsf\&layout=compact\&theme=tokyonight\&locale=pt-br)" /> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>Investigar, compreender e construir conhecimento.\</i>
+\</p>
